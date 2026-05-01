@@ -1,0 +1,107 @@
+.page { display: flex; flex-direction: column; gap: 24px; }
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.statCard {
+  background: var(--green-800);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.statLabel {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 8px;
+}
+
+.statValue {
+  font-family: 'Syne', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.statChange { font-size: 12px; margin-top: 6px; }
+.up   { color: #4ab550; }
+.down { color: var(--red); }
+
+.chartGrid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: var(--green-800);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.cardTitle {
+  font-family: 'Syne', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.badge {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  background: var(--green-700);
+  color: var(--green-300);
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.chartWrap { position: relative; width: 100%; height: 220px; }
+
+.cropsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.cropCard {
+  background: var(--green-700);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cropIcon { font-size: 28px; margin-bottom: 6px; }
+.cropName { font-family: 'Syne', sans-serif; font-size: 15px; font-weight: 600; color: var(--text-main); }
+.cropSub  { font-size: 12px; color: var(--text-muted); }
+
+.tag {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  margin-top: 6px;
+}
+
+.green { background: rgba(74,181,80,.18); color: #7dd483; }
+.amber { background: rgba(232,160,32,.18); color: var(--amber-light); }
+.blue  { background: rgba(74,159,212,.18); color: #88c4e8; }
+
+@media (max-width: 900px) {
+  .statsGrid  { grid-template-columns: 1fr 1fr; }
+  .chartGrid  { grid-template-columns: 1fr; }
+  .cropsGrid  { grid-template-columns: 1fr 1fr; }
+}

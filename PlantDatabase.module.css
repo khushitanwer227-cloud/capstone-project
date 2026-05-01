@@ -1,0 +1,63 @@
+.searchWrap { margin-bottom: 20px; }
+
+.input {
+  width: 100%;
+  background: var(--green-800);
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+}
+
+.input:focus { border-color: var(--green-500); }
+.input::placeholder { color: var(--text-muted); }
+
+.hint { font-size: 12px; color: var(--text-muted); margin-top: 6px; }
+
+.loading {
+  display: flex; align-items: center; justify-content: center;
+  gap: 12px; padding: 48px; color: var(--text-muted); font-size: 14px;
+}
+
+.spinner {
+  width: 20px; height: 20px;
+  border: 2px solid var(--border);
+  border-top-color: var(--green-400);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.empty { text-align: center; padding: 48px; color: var(--text-muted); font-size: 15px; }
+.error { background: rgba(224,85,85,.12); border: 1px solid var(--red); border-radius: 8px; padding: 12px 16px; color: var(--red); font-size: 14px; margin-bottom: 16px; }
+
+.list { display: flex; flex-direction: column; gap: 10px; }
+
+.plantItem {
+  background: var(--green-800);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  transition: border-color 0.2s;
+}
+
+.plantItem:hover { border-color: var(--green-600); }
+
+.plantIcon { font-size: 26px; flex-shrink: 0; }
+.plantInfo { flex: 1; }
+.plantName { font-size: 15px; font-weight: 500; color: var(--text-main); }
+.plantSci  { font-size: 12px; color: var(--text-muted); font-style: italic; margin-top: 3px; }
+
+.tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+
+.tagGreen { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 500; background: rgba(74,181,80,.18); color: #7dd483; }
+.tagAmber { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 500; background: rgba(232,160,32,.18); color: #ffd066; }
+.tagRed   { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 500; background: rgba(224,85,85,.18); color: #ff8888; }
